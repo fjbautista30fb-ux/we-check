@@ -42,3 +42,12 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# AI tooling and local config (keep out of the public repo)
+.claude/
+.cursor/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+skills-lock.json
+docs/SESSION-HANDOFF.md
